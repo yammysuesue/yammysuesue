@@ -10,29 +10,42 @@ I study how uncertainty shapes decisions in health research. My work ranges from
 
 ## ![Selected projects](assets/headings/projects.svg)
 
-[![Breast cancer survival over time](assets/headings/survival.svg)](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data)
+<p align="center">
+<a href="https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data"><img src="assets/cards/survival.svg" width="350" alt="Breast cancer survival over time"/></a>
+<a href="https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction"><img src="assets/cards/pulse.svg" width="350" alt="Two vital signs from one pulse signal"/></a>
+<br/>
+<a href="https://github.com/yammysuesue/vit"><img src="assets/cards/vision.svg" width="350" alt="Weed identification with DINOv2"/></a>
+<a href="https://github.com/yammysuesue/intern-radar"><img src="assets/cards/radar.svg" width="350" alt="InternRadar"/></a>
+</p>
+
+<details>
+<summary>Project notes, figures and live demo</summary>
+
+**[Breast cancer survival over time](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data)**
 
 How does the choice of follow-up horizon change a survival comparison? I examined dynamic RMST differences and simultaneous confidence bands in **5,453 women** in the SEER registry.
 
 [Study figures](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data#how-to-read-the-curves) · R · Survival analysis
 
-[![Two vital signs from one pulse signal](assets/headings/pulse.svg)](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction)
+**[Two vital signs from one pulse signal](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction)**
 
 I combined a 1D CNN with signal features to estimate heart and respiratory rates. Mean absolute errors on simulated windows were **0.63 beats/min** and **0.15 breaths/min**.
 
 [Agreement plots](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction/tree/main/results/20251201_191821/evaluation/Fig) · PyTorch · SciPy
 
-[![Weed identification with DINOv2](assets/headings/vision.svg)](https://github.com/yammysuesue/vit)
+**[Weed identification with DINOv2](https://github.com/yammysuesue/vit)**
 
 I trained an attention pooling head on frozen vision features for **10 species**. After excluding two exact matches that also appeared in the training and validation pool, **160 of 162** test predictions were correct.
 
 [Error analysis](https://github.com/yammysuesue/vit/tree/main/error_analysis) · Python · Vision Transformers
 
-[![InternRadar](assets/headings/radar.svg)](https://github.com/yammysuesue/intern-radar)
+**[InternRadar](https://github.com/yammysuesue/intern-radar)**
 
 I built a dashboard that screens US internships for doctoral students, links to employer listings and tracks applications. The public job feed stays separate from personal records.
 
 [Live dashboard](https://intern-radar-yz.blueblanket16.chatgpt.site) · TypeScript · Python
+
+</details>
 
 <a name="research"></a>
 
