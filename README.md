@@ -1,44 +1,74 @@
-# Yixuan (Joanne) Zeng
+![Yixuan (Joanne) Zeng, Statistics PhD student at the University of Georgia](assets/joanne.svg)
 
-**Statistics PhD student at the University of Georgia** · Biostatistics, data science & machine learning
+I study how uncertainty shapes decisions in health research. My work ranges from calibrating infectious disease models to estimating survival differences over time. I also build machine learning tools for signals and images.
 
-I study how to draw conclusions from imperfect health data. My research uses Bayesian simulation to study infectious disease transmission and survival analysis to compare outcomes over time. I also build models for physiological signals and images.
-
-**Seeking Summer 2027 internships** in biostatistics, data science and machine learning.
+[Google Scholar](https://scholar.google.com/citations?user=CRzTCHsAAAAJ&hl=en) &nbsp; · &nbsp; [Selected projects](#selected-projects) &nbsp; · &nbsp; [Research](#research) &nbsp; · &nbsp; [Publications](#publications)
 
 <img src="./assets/titi_banner.png" width="100%" alt="Titi, my cat" />
 
 ## Selected projects
 
-### [Heart and respiratory rates from a single pulse signal](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Can one 10-second recording capture both rates? I combined a 1D convolutional network with time and frequency features, then trained separate prediction heads. On **19,200 held-out signal windows**, mean absolute error was **0.63 beats/min** for heart rate and **0.15 breaths/min** for respiratory rate.
+**[Breast cancer survival over time](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data)**
 
-[PyTorch model](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction/blob/main/ppg_hr_rr_model.py) · [Agreement plots](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction/tree/main/results/20251201_191821/evaluation/Fig)
+How does the choice of follow-up horizon change a survival comparison? I examined dynamic RMST differences and simultaneous confidence bands in SEER data.
 
-### [Plant identification with DINOv2](https://github.com/yammysuesue/vit)
+[Study figures](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data#how-to-read-the-curves) · R · Survival analysis
 
-I trained a classifier on frozen Vision Transformer features to distinguish **10 weed species**. It classified **162 of 164 test images** correctly. Both errors in the linked predictions pointed to the same species, Palmer amaranth.
+</td>
+<td width="50%" valign="top">
 
-[Training code](https://github.com/yammysuesue/vit/blob/main/train_dinov2_stage1.py) · [Confusion matrix](https://github.com/yammysuesue/vit/blob/main/confusion_matrix.csv) · [Two misclassified images](https://github.com/yammysuesue/vit/blob/main/error_analysis/misclassified_grid.png)
+**[Two vital signs from one pulse signal](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction)**
 
-### [InternRadar](https://github.com/yammysuesue/intern-radar)
+I combined a 1D CNN with signal features to estimate heart and respiratory rates. Mean absolute errors on simulated windows were **0.63 beats/min** and **0.15 breaths/min**.
 
-I built a search and tracking tool for PhD students looking for US internships. A Python pipeline checks eligibility against employer listings. The React and TypeScript dashboard lets applicants compare pay, open the original posting and track applications.
+[Agreement plots](https://github.com/yammysuesue/Heart-Rate-and-Respiratory-Rate-Prediction/tree/main/results/20251201_191821/evaluation/Fig) · PyTorch · SciPy
 
-[Live dashboard](https://intern-radar-yz.blueblanket16.chatgpt.site) · [Eligibility tests](https://github.com/yammysuesue/intern-radar/blob/main/pipeline/test_scan.py)
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-## Statistical research
+**[Weed identification with DINOv2](https://github.com/yammysuesue/vit)**
 
-- **Infectious disease modeling** · I use sequential Monte Carlo approximate Bayesian computation to calibrate an agent-based model of schistosomiasis transmission in the Lake Victoria region.
-- **Survival analysis** · I study how differences in restricted mean survival time change across follow-up horizons in SEER breast cancer data.
-- **[Environmental exposure assessment](https://github.com/yammysuesue/risk-assessment-campy)** · I work with R and Stan to quantify uncertainty in estimates of Campylobacter exposure across multiple pathways.
+I trained an attention pooling head on frozen vision features for **10 species**. I also checked the image split for exact duplicates and traced both classification errors to one predicted class.
 
-## Tools I use
+[Error analysis](https://github.com/yammysuesue/vit/tree/main/error_analysis) · Python · Vision Transformers
 
-**Statistical computing** · R, SAS, Stan, SQL  
-**Machine learning** · Python, PyTorch, scikit-learn, XGBoost, SHAP  
-**Research workflows** · Linux, Slurm, GitHub Actions, Quarto, LaTeX
+</td>
+<td valign="top">
+
+**[InternRadar](https://github.com/yammysuesue/intern-radar)**
+
+I built a dashboard that screens US internships for doctoral students, links to employer listings and tracks applications. The public job feed stays separate from personal records.
+
+[Live dashboard](https://intern-radar-yz.blueblanket16.chatgpt.site) · TypeScript · Python
+
+</td>
+</tr>
+</table>
+
+## Research
+
+- **Bayesian computation** · I built a bank of **45,000 simulations** on a computing cluster to calibrate an agent-based model of schistosomiasis transmission. I compare approximate Bayesian computation methods by measuring how much uncertainty narrows after calibration.
+- **Kidney function** · I studied the reliability of repeated measurements and evaluated whether **10 urinary biomarkers** improve prediction of changes in kidney function in a cohort of 125 participants.
+- **[Environmental exposure](https://github.com/yammysuesue/yammysuesue/risk-assessment-campy)** · I use R and Stan to study uncertainty in estimates of Campylobacter exposure across multiple pathways.
+
+## Publications
+
+- **First author** · [Determination of prognostic factors of breast cancer patients: Application of a dynamic restricted mean survival time curve](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data) · *Chinese Journal of Health Statistics*
+- **Co-author** · [Systematic Review and Meta-Analysis of Clinical Severity and Population-Specific Outcomes of Human Metapneumovirus Infection](https://doi.org/10.1093/ofid/ofag634) · *Open Forum Infectious Diseases*, 2026
+
+## Technical toolkit
+
+**Statistical computing** &nbsp; ![R](https://img.shields.io/badge/R-DCD6F6?style=flat-square) ![SAS](https://img.shields.io/badge/SAS-DCD6F6?style=flat-square) ![Stan](https://img.shields.io/badge/Stan-DCD6F6?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-DCD6F6?style=flat-square)
+
+**Machine learning** &nbsp; ![Python](https://img.shields.io/badge/Python-CBE8F1?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-CBE8F1?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-CBE8F1?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-CBE8F1?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-CBE8F1?style=flat-square)
+
+**Research workflows** &nbsp; ![Linux](https://img.shields.io/badge/Linux-F4D6E6?style=flat-square) ![Slurm](https://img.shields.io/badge/Slurm-F4D6E6?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-F4D6E6?style=flat-square) ![Quarto](https://img.shields.io/badge/Quarto-F4D6E6?style=flat-square) ![LaTeX](https://img.shields.io/badge/LaTeX-F4D6E6?style=flat-square)
 
 ---
 
