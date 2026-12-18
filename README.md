@@ -51,15 +51,28 @@ I built a dashboard that screens US internships for doctoral students, links to 
 
 ## ![Research](assets/headings/research.svg)
 
-![Bayesian computation](assets/headings/bayes.svg)
+<p align="center">
+<img src="assets/cards/bayesian.svg" width="231" alt="Bayesian computation with SMC-ABC and 45,000 simulations" />
+<img src="assets/cards/kidney.svg" width="231" alt="Kidney function and urinary biomarkers in 125 participants" />
+<a href="https://github.com/yammysuesue/risk-assessment-campy"><img src="assets/cards/environment.svg" width="231" alt="Environmental exposure modeling with R and Stan — open repository" /></a>
+</p>
+
+<details>
+<summary>Research methods and study details</summary>
+
+**Bayesian computation**
 
 I built a bank of **45,000 simulations** on a computing cluster to calibrate an agent-based model of schistosomiasis transmission. I estimate **15 free parameters** using SMC-ABC and compare methods by measuring how much uncertainty narrows after calibration.
-![Kidney function](assets/headings/kidney.svg)
+
+**Kidney function**
 
 I studied the reliability of repeated measurements and evaluated whether **10 urinary biomarkers** improve prediction of changes in kidney function in a cohort of 125 participants.
-[![Environmental exposure](assets/headings/exposure.svg)](https://github.com/yammysuesue/risk-assessment-campy)
+
+**Environmental exposure**
 
 I use R and Stan to study uncertainty in estimates of Campylobacter exposure across multiple pathways.
+
+</details>
 
 <a name="publications"></a>
 
