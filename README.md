@@ -14,7 +14,7 @@ I study how uncertainty shapes decisions in health research. My work ranges from
 
 **[Breast cancer survival over time](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data)**
 
-How does the choice of follow-up horizon change a survival comparison? I examined dynamic RMST differences and simultaneous confidence bands in SEER data.
+How does the choice of follow-up horizon change a survival comparison? I examined dynamic RMST differences and simultaneous confidence bands in **5,453 women** in the SEER registry.
 
 [Study figures](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data#how-to-read-the-curves) · R · Survival analysis
 
@@ -34,7 +34,7 @@ I combined a 1D CNN with signal features to estimate heart and respiratory rates
 
 **[Weed identification with DINOv2](https://github.com/yammysuesue/vit)**
 
-I trained an attention pooling head on frozen vision features for **10 species**. I also checked the image split for exact duplicates and traced both classification errors to one predicted class.
+I trained an attention pooling head on frozen vision features for **10 species**. After excluding two exact matches that also appeared in the training and validation pool, **160 of 162** test predictions were correct.
 
 [Error analysis](https://github.com/yammysuesue/vit/tree/main/error_analysis) · Python · Vision Transformers
 
@@ -53,14 +53,14 @@ I built a dashboard that screens US internships for doctoral students, links to 
 
 ## Research
 
-- **Bayesian computation** · I built a bank of **45,000 simulations** on a computing cluster to calibrate an agent-based model of schistosomiasis transmission. I compare approximate Bayesian computation methods by measuring how much uncertainty narrows after calibration.
+- **Bayesian computation** · I built a bank of **45,000 simulations** on a computing cluster to calibrate an agent-based model of schistosomiasis transmission. I estimate **15 free parameters** using SMC-ABC and compare methods by measuring how much uncertainty narrows after calibration.
 - **Kidney function** · I studied the reliability of repeated measurements and evaluated whether **10 urinary biomarkers** improve prediction of changes in kidney function in a cohort of 125 participants.
 - **[Environmental exposure](https://github.com/yammysuesue/yammysuesue/risk-assessment-campy)** · I use R and Stan to study uncertainty in estimates of Campylobacter exposure across multiple pathways.
 
 ## Publications
 
-- **First author** · [Determination of prognostic factors of breast cancer patients: Application of a dynamic restricted mean survival time curve](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data) · *Chinese Journal of Health Statistics*
-- **Co-author** · [Systematic Review and Meta-Analysis of Clinical Severity and Population-Specific Outcomes of Human Metapneumovirus Infection](https://doi.org/10.1093/ofid/ofag634) · *Open Forum Infectious Diseases*, 2026
+- **First author** · [Determination of prognostic factors of breast cancer patients: Application of a dynamic restricted mean survival time curve](https://github.com/yammysuesue/R-pipeline-for-dynamic-RMST-confidence-bands-on-SEER-breast-cancer-data) · *Chinese Journal of Health Statistics*, 2022
+- **Co-second author** · [Systematic Review and Meta-Analysis of Clinical Severity and Population-Specific Outcomes of Human Metapneumovirus Infection](https://doi.org/10.1093/ofid/ofag634) · *Open Forum Infectious Diseases*, 2026
 
 ## Technical toolkit
 
